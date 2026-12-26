@@ -43,7 +43,7 @@ An end-to-end **Exploratory Data Analysis (EDA)** and **time-series trend detect
 
 ## 🛠️ Methodology & Workflow
 
-![Project Workflow Diagram](images/project_workflow.png)
+<!-- ![Project Workflow Diagram](images/project_workflow.png) -->
 
 ```mermaid
 flowchart LR
